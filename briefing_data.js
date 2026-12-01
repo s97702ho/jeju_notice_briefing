@@ -2781,7 +2781,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-01": {
     "label": "2026. 12. 01. (최근 7일: 11. 24. ~ 12. 01.)",
-    "updatedAt": "2026. 12. 01. 14:10",
+    "updatedAt": "2026. 12. 01. 14:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -2805,7 +2805,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=6",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=7",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
@@ -2818,7 +2818,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시계획시설(종합의료시설) 일부 조성사업 4차 수용재결신청서 열람 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=8",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=6",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
