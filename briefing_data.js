@@ -3057,8 +3057,47 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-02": {
     "label": "2026. 12. 02. (최근 7일: 11. 25. ~ 12. 02.)",
-    "updatedAt": "2026. 12. 02. 08:55",
+    "updatedAt": "2026. 12. 02. 10:10",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "개발사업",
+        "noticeNo": "2026-3674 (공고)",
+        "title": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고",
+        "dept": "관광교류국 관광산업과",
+        "date": "2026. 12. 02.",
+        "isoDate": "2026-12-02",
+        "summary": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68560",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "개발사업",
+        "noticeNo": "2026-296 (고시)",
+        "title": "봉개휴양림 관광지 조성사업 개발사업시행 변경 승인 및 고시",
+        "dept": "관광교류국 관광산업과",
+        "date": "2026. 12. 02.",
+        "isoDate": "2026-12-02",
+        "summary": "봉개휴양림 관광지 조성사업 개발사업시행 변경 승인 및 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68551",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "2026-295 (고시)",
+        "title": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시",
+        "dept": "도시건설국 도시계획과",
+        "date": "2026. 12. 02.",
+        "isoDate": "2026-12-02",
+        "summary": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68543",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
+      },
       {
         "agency": "제주도청",
         "tag": "개발사업",
@@ -3081,7 +3120,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=9",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=10",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
@@ -3094,7 +3133,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시계획시설(종합의료시설) 일부 조성사업 4차 수용재결신청서 열람 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=9",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=10",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
