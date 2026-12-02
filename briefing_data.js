@@ -3057,7 +3057,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-02": {
     "label": "2026. 12. 02. (최근 7일: 11. 25. ~ 12. 02.)",
-    "updatedAt": "2026. 12. 02. 14:55",
+    "updatedAt": "2026. 12. 02. 16:03",
     "notices": [
       {
         "agency": "제주도청",
@@ -3107,7 +3107,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=2",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=3",
         "source": "고시·공고"
       },
       {
@@ -3132,7 +3132,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=10",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
@@ -3254,6 +3254,19 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "서귀포시",
+        "tag": "개발사업",
+        "noticeNo": "제2026-297호",
+        "title": "신산리 마을단위특화개발사업 기본계획(변경, 2차) 고시",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 20.",
+        "isoDate": "2026-11-20",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
+      },
+      {
+        "agency": "서귀포시",
         "tag": "지형도면·토지규제",
         "noticeNo": "서귀포시 고시 제2026-303호",
         "title": "초지 지형도면 등 해제고시",
@@ -3302,19 +3315,6 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68396",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027"
-      },
-      {
-        "agency": "서귀포시",
-        "tag": "개발사업",
-        "noticeNo": "서귀포시 고시 제2026-297호",
-        "title": "신산리 마을단위특화개발사업 기본계획 변경(2차) 고시",
-        "dept": "해양수산과",
-        "date": "2026. 11. 17.",
-        "isoDate": "2026-11-17",
-        "summary": "신산리 마을단위특화개발사업 기본계획 변경(2차) 고시 관련 고시·공고입니다. (서귀포시청 관리번호: 76261)",
-        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76261",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
       },
       {
         "agency": "제주도청",
