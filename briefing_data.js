@@ -3372,7 +3372,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-03": {
     "label": "2026. 12. 03. (최근 7일: 11. 26. ~ 12. 03.)",
-    "updatedAt": "2026. 12. 03. 12:10",
+    "updatedAt": "2026. 12. 03. 12:55",
     "notices": [
       {
         "agency": "제주시",
@@ -3388,14 +3388,14 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
-        "tag": "개발사업",
-        "noticeNo": "2026-3674 (공고)",
-        "title": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고",
-        "dept": "관광교류국 관광산업과",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "2026-295 (고시)",
+        "title": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시",
+        "dept": "도시건설국 도시계획과",
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
-        "summary": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68560",
+        "summary": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68543",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
       },
@@ -3414,14 +3414,14 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-295 (고시)",
-        "title": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시",
-        "dept": "도시건설국 도시계획과",
+        "tag": "개발사업",
+        "noticeNo": "2026-3674 (공고)",
+        "title": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고",
+        "dept": "관광교류국 관광산업과",
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
-        "summary": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68543",
+        "summary": "『백통신원 제주리조트』개발사업시행 변경승인 신청에 따른 열람 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68560",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
       },
@@ -3438,19 +3438,6 @@ window.JEJU_BRIEFING_DATA = {
         "source": "고시·공고"
       },
       {
-        "agency": "제주도청",
-        "tag": "개발사업",
-        "noticeNo": "2026-3626 (공고)",
-        "title": "올드상하이팜 농어촌관광휴양단지 개발사업시행 승인(변경) 신청에 따른 열람 공고",
-        "dept": "농축산식품국 친환경농업정책과",
-        "date": "2026. 11. 27.",
-        "isoDate": "2026-11-27",
-        "summary": "올드상하이팜 농어촌관광휴양단지 개발사업시행 승인(변경) 신청에 따른 열람 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68503",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
-      },
-      {
         "agency": "제주시",
         "tag": "도시계획시설·실시계획",
         "noticeNo": "제주시 공고 제2026-3963호",
@@ -3460,6 +3447,19 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=12",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "개발사업",
+        "noticeNo": "2026-3626 (공고)",
+        "title": "올드상하이팜 농어촌관광휴양단지 개발사업시행 승인(변경) 신청에 따른 열람 공고",
+        "dept": "농축산식품국 친환경농업정책과",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "올드상하이팜 농어촌관광휴양단지 개발사업시행 승인(변경) 신청에 따른 열람 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68503",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
@@ -3480,14 +3480,14 @@ window.JEJU_BRIEFING_DATA = {
     "archiveNotices": [
       {
         "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-284 (고시)",
-        "title": "김녕관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시",
+        "tag": "개발사업",
+        "noticeNo": "2026-282 (고시)",
+        "title": "곽지관광지(유원지) 개발사업시행 승인(변경) 고시",
         "dept": "관광교류국 관광산업과",
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
-        "summary": "김녕관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68440",
+        "summary": "곽지관광지(유원지) 개발사업시행 승인(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68438",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
@@ -3506,14 +3506,14 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
-        "tag": "개발사업",
-        "noticeNo": "2026-282 (고시)",
-        "title": "곽지관광지(유원지) 개발사업시행 승인(변경) 고시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "2026-284 (고시)",
+        "title": "김녕관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시",
         "dept": "관광교류국 관광산업과",
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
-        "summary": "곽지관광지(유원지) 개발사업시행 승인(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68438",
+        "summary": "김녕관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68440",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
@@ -3556,6 +3556,19 @@ window.JEJU_BRIEFING_DATA = {
         "source": "고시·공고"
       },
       {
+        "agency": "서귀포시",
+        "tag": "개발사업",
+        "noticeNo": "제2026-297호",
+        "title": "신산리 마을단위특화개발사업 기본계획(변경, 2차) 고시",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 20.",
+        "isoDate": "2026-11-20",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
+      },
+      {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
         "noticeNo": "2026-287 (고시)",
@@ -3578,19 +3591,6 @@ window.JEJU_BRIEFING_DATA = {
         "summary": "제주특별자치도 폐기물처리시설 입지 결정(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68437",
         "source": "고시·공고"
-      },
-      {
-        "agency": "서귀포시",
-        "tag": "개발사업",
-        "noticeNo": "제2026-297호",
-        "title": "신산리 마을단위특화개발사업 기본계획(변경, 2차) 고시",
-        "dept": "제주특별자치도보",
-        "date": "2026. 11. 20.",
-        "isoDate": "2026-11-20",
-        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291",
-        "source": "도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
       },
       {
         "agency": "서귀포시",
