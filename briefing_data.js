@@ -3372,7 +3372,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-03": {
     "label": "2026. 12. 03. (최근 7일: 11. 26. ~ 12. 03.)",
-    "updatedAt": "2026. 12. 03. 16:55",
+    "updatedAt": "2026. 12. 03. 18:10",
     "notices": [
       {
         "agency": "제주시",
@@ -3383,7 +3383,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 03.",
         "isoDate": "2026-12-03",
         "summary": "초지 지형도면 등 해제고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=2",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=1",
         "source": "고시·공고"
       },
       {
@@ -3434,7 +3434,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=3",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=4",
         "source": "고시·공고"
       },
       {
@@ -3459,7 +3459,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=13",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=14",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
@@ -3526,7 +3526,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
         "summary": "도시계획시설(제1-62호 및 제1-64호 어린이공원)조성사업 공사완료 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=109989&currentPageNo=18",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=109989&currentPageNo=19",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
