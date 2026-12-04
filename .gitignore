@@ -1,0 +1,6 @@
+# 민감 정보 및 로컬 전용 스크립트·임시 파일 제외
+github_token.txt
+*.bat
+update_briefing.ps1
+sync_jejusi_to_github.ps1
+jeju_briefing_*.html
