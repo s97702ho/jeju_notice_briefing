@@ -3699,7 +3699,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-04": {
     "label": "2026. 12. 04. (최근 7일: 11. 27. ~ 12. 04.)",
-    "updatedAt": "2026. 12. 04. 12:55",
+    "updatedAt": "2026. 12. 04. 16:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -3774,8 +3774,45 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=6",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=7",
         "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3658 (공고)",
+        "title": "사업수행능력 세부평가기준 확정 공고 (중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역)",
+        "dept": "도시건설국 건설과",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "사업수행능력 세부평가기준 확정 공고 (중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역) 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68541",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3655 (공고)",
+        "title": "사업수행능력 세부평가기준 확정 공고(중산간도로 확장사업(귀덕~상가) 전략 및 환경영향평가 용역)",
+        "dept": "도시건설국 건설과",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "사업수행능력 세부평가기준 확정 공고(중산간도로 확장사업(귀덕~상가) 전략 및 환경영향평가 용역) 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68538",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "산업·농공단지",
+        "noticeNo": "2026-3635 (공고)",
+        "title": "제주 자원순환재활용산업단지 진입도로 사업 보상계획 열람공고에 따른 주민 등의 의견 청취 공고",
+        "dept": "환경산림자원국 자원순환과",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "제주 자원순환재활용산업단지 진입도로 사업 보상계획 열람공고에 따른 주민 등의 의견 청취 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68512",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
       {
         "agency": "제주도청",
@@ -3815,9 +3852,45 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=15",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
+      },
+      {
+        "agency": "제주시",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "제주시 공고 제2026-3994호",
+        "title": "주택건설사업 착공신고에 따른 환경영향평가대상사업 공고",
+        "dept": "주택과",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "주택건설사업 착공신고에 따른 환경영향평가대상사업 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110178&currentPageNo=17",
+        "source": "고시·공고"
       }
     ],
     "archiveNotices": [
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3614 (공고)",
+        "title": "「산양곶자왈 생태체험관 운영」 민간위탁사무 수탁기관 공개모집 공고",
+        "dept": "환경산림자원국 환경정책과",
+        "date": "2026. 11. 26.",
+        "isoDate": "2026-11-26",
+        "summary": "「산양곶자왈 생태체험관 운영」 민간위탁사무 수탁기관 공개모집 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68491",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3599 (공고)",
+        "title": "전략환경영향평가서(기후변화영향평가서) 초안 주민 등의 의견 수렴 결과 및 반영 여부 공개 공고",
+        "dept": "안전건강실 자연재난과",
+        "date": "2026. 11. 25.",
+        "isoDate": "2026-11-25",
+        "summary": "전략환경영향평가서(기후변화영향평가서) 초안 주민 등의 의견 수렴 결과 및 반영 여부 공개 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68472",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
@@ -3860,14 +3933,14 @@ window.JEJU_BRIEFING_DATA = {
       {
         "agency": "제주시",
         "tag": "도시계획시설·실시계획",
-        "noticeNo": "제주시 공고 제2026-3895호",
-        "title": "도시계획시설(제1-62호 및 제1-64호 어린이공원)조성사업 공사완료 공고",
-        "dept": "공원녹지과",
+        "noticeNo": "제2026-3895호",
+        "title": "도시계획시설(제1-62호,제1-64호 어린이공원) 조성사업 공사완료 공고",
+        "dept": "제주특별자치도보",
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
-        "summary": "도시계획시설(제1-62호 및 제1-64호 어린이공원)조성사업 공사완료 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=109989&currentPageNo=20",
-        "source": "고시·도보",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826",
+        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
       {
@@ -3892,7 +3965,31 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
         "summary": "2027년 제주시 지적재조사사업 실시계획 공람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110129&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110129&currentPageNo=20",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "산업·농공단지",
+        "noticeNo": "2026-3589 (공고)",
+        "title": "제주 자원순환재활용산업단지 조성사업 복개형 저류지 공법선정위원회 결과 공고",
+        "dept": "환경산림자원국 자원순환과",
+        "date": "2026. 11. 24.",
+        "isoDate": "2026-11-24",
+        "summary": "제주 자원순환재활용산업단지 조성사업 복개형 저류지 공법선정위원회 결과 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68460",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3598 (공고)",
+        "title": "추자항 해경부두 축조공사 환경영향평가항목 등의 결정내용 공개",
+        "dept": "해양수산국 해운항만과",
+        "date": "2026. 11. 23.",
+        "isoDate": "2026-11-23",
+        "summary": "추자항 해경부두 축조공사 환경영향평가항목 등의 결정내용 공개 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68471",
         "source": "고시·공고"
       },
       {
@@ -3985,6 +4082,18 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3518 (공고)",
+        "title": "중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역 사업수행능력 세부평가기준(안) 공개",
+        "dept": "도시건설국 건설과",
+        "date": "2026. 11. 13.",
+        "isoDate": "2026-11-13",
+        "summary": "중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역 사업수행능력 세부평가기준(안) 공개 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68368",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주도청",
         "tag": "개발사업",
         "noticeNo": "2026-3503 (공고)",
         "title": "핀크스 비오토피아 휴양리조트 개발사업시행 변경승인 신청에 따른 열람 공고",
@@ -4034,6 +4143,19 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041290",
         "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041290"
+      },
+      {
+        "agency": "제주시",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "제2026-3693호",
+        "title": "명월공원 조성사업 환경영향평가서(초안) 주민공람 및 설명회 개최 공고",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 06.",
+        "isoDate": "2026-11-06",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2040815",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2040815"
       }
     ]
   }
