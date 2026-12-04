@@ -3699,7 +3699,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-04": {
     "label": "2026. 12. 04. (최근 7일: 11. 27. ~ 12. 04.)",
-    "updatedAt": "2026. 12. 04. 10:55",
+    "updatedAt": "2026. 12. 04. 11:34",
     "notices": [
       {
         "agency": "제주도청",
@@ -3866,7 +3866,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
         "summary": "도시계획시설(제1-62호 및 제1-64호 어린이공원)조성사업 공사완료 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=109989&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=109989&currentPageNo=20",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
@@ -3892,7 +3892,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 25.",
         "isoDate": "2026-11-25",
         "summary": "2027년 제주시 지적재조사사업 실시계획 공람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110129&currentPageNo=17",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110129&currentPageNo=19",
         "source": "고시·공고"
       },
       {
