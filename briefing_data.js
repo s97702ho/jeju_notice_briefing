@@ -5057,7 +5057,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-08": {
     "label": "2026. 12. 08. (최근 7일: 12. 01. ~ 12. 08.)",
-    "updatedAt": "2026. 12. 08. 08:01",
+    "updatedAt": "2026. 12. 08. 08:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -5451,6 +5451,18 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041564",
         "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041564"
+      },
+      {
+        "agency": "서귀포시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "서귀포시 공고 제2026-2949호",
+        "title": "2027년 지적재조사사업 실시계획 공람 공고",
+        "dept": "종합민원실",
+        "date": "2026. 11. 12.",
+        "isoDate": "2026-11-12",
+        "summary": "2027년 지적재조사사업 실시계획 공람 공고 관련 고시·공고입니다. (서귀포시청 관리번호: 76208)",
+        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76208",
+        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
