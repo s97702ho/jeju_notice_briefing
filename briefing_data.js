@@ -4623,7 +4623,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-07": {
     "label": "2026. 12. 07. (최근 7일: 11. 30. ~ 12. 07.)",
-    "updatedAt": "2026. 12. 07. 16:55",
+    "updatedAt": "2026. 12. 07. 18:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -4671,7 +4671,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 03.",
         "isoDate": "2026-12-03",
         "summary": "초지 지형도면 등 해제고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=6",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=8",
         "source": "고시·공고"
       },
       {
@@ -4812,7 +4812,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "주택건설사업 착공신고에 따른 환경영향평가대상사업 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110178&currentPageNo=18",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110178&currentPageNo=20",
         "source": "고시·공고"
       },
       {
