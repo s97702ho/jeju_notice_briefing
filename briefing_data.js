@@ -4623,7 +4623,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-07": {
     "label": "2026. 12. 07. (최근 7일: 11. 30. ~ 12. 07.)",
-    "updatedAt": "2026. 12. 07. 18:55",
+    "updatedAt": "2026. 12. 07. 19:33",
     "notices": [
       {
         "agency": "제주도청",
@@ -4975,8 +4975,7 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-18",
         "summary": "도시계획시설(공원) 조성사업 실시계획작성(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68420",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
+        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
@@ -4988,8 +4987,7 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-18",
         "summary": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면(변경없음) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68396",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027"
+        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
@@ -5047,19 +5045,6 @@ window.JEJU_BRIEFING_DATA = {
         "tag": "개발사업",
         "noticeNo": "도보 (seq:2041290)",
         "title": "제946호 제주특별자치도 개발사업시행 승인 등에 관한 조례 시행규칙 일부개정규칙",
-        "dept": "제주특별자치도보",
-        "date": "2026. 11. 11.",
-        "isoDate": "2026-11-11",
-        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041290",
-        "source": "도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041290"
-      },
-      {
-        "agency": "제주시",
-        "tag": "민간특례",
-        "noticeNo": "제2026-445호",
-        "title": "도시공원(중부) 민간특례사업 도시관리계획(공원조성계획) 결정(경미한변경) 및 지형도면 고시",
         "dept": "제주특별자치도보",
         "date": "2026. 11. 11.",
         "isoDate": "2026-11-11",
