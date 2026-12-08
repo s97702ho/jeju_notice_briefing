@@ -5057,7 +5057,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-08": {
     "label": "2026. 12. 08. (최근 7일: 12. 01. ~ 12. 08.)",
-    "updatedAt": "2026. 12. 08. 16:10",
+    "updatedAt": "2026. 12. 08. 16:55",
     "notices": [
       {
         "agency": "제주시",
@@ -5202,14 +5202,14 @@ window.JEJU_BRIEFING_DATA = {
       {
         "agency": "제주시",
         "tag": "도시계획시설·실시계획",
-        "noticeNo": "제주시 공고 제2026-3968호",
+        "noticeNo": "제2026-3968호",
         "title": "도시계획시설(종합의료시설) 일부 조성사업 4차 수용재결신청서 열람 공고",
-        "dept": "도시계획과",
+        "dept": "제주특별자치도보",
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
-        "summary": "도시계획시설(종합의료시설) 일부 조성사업 4차 수용재결신청서 열람 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=20",
-        "source": "고시·도보",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133",
+        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
       {
