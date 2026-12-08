@@ -5057,32 +5057,8 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-08": {
     "label": "2026. 12. 08. (최근 7일: 12. 01. ~ 12. 08.)",
-    "updatedAt": "2026. 12. 08. 12:55",
+    "updatedAt": "2026. 12. 08. 16:10",
     "notices": [
-      {
-        "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-3744 (공고)",
-        "title": "비관리청 항만개발사업 실시계획 공고(서귀포 해양경찰서 연안구조정 계류시설 이전 설치 공사)",
-        "dept": "해양수산국 해운항만과",
-        "date": "2026. 12. 08.",
-        "isoDate": "2026-12-08",
-        "summary": "비관리청 항만개발사업 실시계획 공고(서귀포 해양경찰서 연안구조정 계류시설 이전 설치 공사) 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68655",
-        "source": "고시·공고"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-3727 (공고)",
-        "title": "비관리청 항만개발사업 실시계획 공고(JDC 제주항 2면세점 노후시설 개선)",
-        "dept": "해양수산국 해운항만과",
-        "date": "2026. 12. 07.",
-        "isoDate": "2026-12-07",
-        "summary": "비관리청 항만개발사업 실시계획 공고(JDC 제주항 2면세점 노후시설 개선) 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68635",
-        "source": "고시·공고"
-      },
       {
         "agency": "제주시",
         "tag": "개발사업",
@@ -5092,21 +5068,8 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=3",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=4",
         "source": "고시·공고"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-3717 (공고)",
-        "title": "비관리청 항만개발사업 실시계획 공고(서귀동 어촌계 해녀식당)",
-        "dept": "해양수산국 해운항만과",
-        "date": "2026. 12. 04.",
-        "isoDate": "2026-12-04",
-        "summary": "비관리청 항만개발사업 실시계획 공고(서귀동 어촌계 해녀식당) 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68623",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044013"
       },
       {
         "agency": "제주시",
@@ -5117,7 +5080,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 03.",
         "isoDate": "2026-12-03",
         "summary": "초지 지형도면 등 해제고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=8",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=9",
         "source": "고시·공고"
       },
       {
@@ -5168,7 +5131,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=12",
         "source": "고시·공고"
       },
       {
@@ -5180,7 +5143,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 11. 27.",
         "isoDate": "2026-11-27",
         "summary": "도시관리계획(도시계획시설: 항만) 결정(변경) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110110&currentPageNo=20",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       }
@@ -5248,18 +5211,6 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110121&currentPageNo=20",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
-      },
-      {
-        "agency": "제주시",
-        "tag": "환경·경관·영향평가",
-        "noticeNo": "제주시 공고 제2026-3994호",
-        "title": "주택건설사업 착공신고에 따른 환경영향평가대상사업 공고",
-        "dept": "주택과",
-        "date": "2026. 11. 27.",
-        "isoDate": "2026-11-27",
-        "summary": "주택건설사업 착공신고에 따른 환경영향평가대상사업 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110178&currentPageNo=20",
-        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
@@ -5463,18 +5414,6 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041564",
         "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2041564"
-      },
-      {
-        "agency": "서귀포시",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "서귀포시 공고 제2026-2949호",
-        "title": "2027년 지적재조사사업 실시계획 공람 공고",
-        "dept": "종합민원실",
-        "date": "2026. 11. 12.",
-        "isoDate": "2026-11-12",
-        "summary": "2027년 지적재조사사업 실시계획 공람 공고 관련 고시·공고입니다. (서귀포시청 관리번호: 76208)",
-        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76208",
-        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
