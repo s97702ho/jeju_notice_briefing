@@ -5445,7 +5445,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-09": {
     "label": "2026. 12. 09. (최근 7일: 12. 02. ~ 12. 09.)",
-    "updatedAt": "2026. 12. 09. 10:10",
+    "updatedAt": "2026. 12. 09. 10:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -5493,7 +5493,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 03.",
         "isoDate": "2026-12-03",
         "summary": "초지 지형도면 등 해제고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=12",
         "source": "고시·공고"
       },
       {
