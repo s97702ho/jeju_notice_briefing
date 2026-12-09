@@ -5445,7 +5445,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-09": {
     "label": "2026. 12. 09. (최근 7일: 12. 02. ~ 12. 09.)",
-    "updatedAt": "2026. 12. 09. 08:55",
+    "updatedAt": "2026. 12. 09. 09:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -5457,6 +5457,18 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-09",
         "summary": "「산양곶자왈 생태체험관 운영」 민간위탁사무 수탁기관 공개모집 재공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68673",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "서귀포시",
+        "tag": "도시·개발",
+        "noticeNo": "서귀포시 공고 제2026-3156호",
+        "title": "하예도시계획도로(중로3-1-5호선) 확포장사업 보상계획 열람공고",
+        "dept": "도시과",
+        "date": "2026. 12. 09.",
+        "isoDate": "2026-12-09",
+        "summary": "하예도시계획도로(중로3-1-5호선) 확포장사업 보상계획 열람공고 관련 고시·공고입니다. (서귀포시청 관리번호: 76583)",
+        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76583",
         "source": "고시·공고"
       },
       {
