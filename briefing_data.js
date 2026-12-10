@@ -5870,7 +5870,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-10": {
     "label": "2026. 12. 10. (최근 7일: 12. 03. ~ 12. 10.)",
-    "updatedAt": "2026. 12. 10. 08:55",
+    "updatedAt": "2026. 12. 10. 09:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -6214,18 +6214,6 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027",
         "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "환경·경관·영향평가",
-        "noticeNo": "2026-3518 (공고)",
-        "title": "중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역 사업수행능력 세부평가기준(안) 공개",
-        "dept": "도시건설국 건설과",
-        "date": "2026. 11. 13.",
-        "isoDate": "2026-11-13",
-        "summary": "중산간도로 확장사업(봉개~와산) 전략 및 환경영향평가 용역 사업수행능력 세부평가기준(안) 공개 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68368",
-        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
