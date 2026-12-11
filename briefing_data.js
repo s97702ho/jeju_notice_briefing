@@ -6295,8 +6295,34 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-11": {
     "label": "2026. 12. 11. (최근 7일: 12. 04. ~ 12. 11.)",
-    "updatedAt": "2026. 12. 11. 08:55",
+    "updatedAt": "2026. 12. 11. 09:10",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "2026-3801 (공고)",
+        "title": "항만시설(건축물) 유지보수공사 실시계획 공고",
+        "dept": "해양수산국 해운항만과",
+        "date": "2026. 12. 11.",
+        "isoDate": "2026-12-11",
+        "summary": "항만시설(건축물) 유지보수공사 실시계획 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68723",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "도보 (seq:2044808)",
+        "title": "제98호 제주특별자치도 환경영향평가서등에 관한 협의업무 처리지침",
+        "dept": "제주특별자치도보",
+        "date": "2026. 12. 11.",
+        "isoDate": "2026-12-11",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
+      },
       {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
@@ -6307,7 +6333,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-10",
         "summary": "제주평화대공원 기반시설(배수개선) 조성사업 실시계획작성 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68712",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
       {
         "agency": "제주도청",
@@ -6330,8 +6357,9 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=4",
-        "source": "고시·공고"
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=6",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
       {
         "agency": "서귀포시",
@@ -6343,7 +6371,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-09",
         "summary": "하예도시계획도로(중로3-1-5호선) 확포장사업 보상계획 열람공고 관련 고시·공고입니다. (서귀포시청 관리번호: 76583)",
         "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76583",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
       {
         "agency": "제주시",
@@ -6354,7 +6383,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=12",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
@@ -6433,7 +6462,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=17",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=18",
         "source": "고시·공고"
       },
       {
