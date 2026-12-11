@@ -6295,7 +6295,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-11": {
     "label": "2026. 12. 11. (최근 7일: 12. 04. ~ 12. 11.)",
-    "updatedAt": "2026. 12. 11. 18:10",
+    "updatedAt": "2026. 12. 11. 18:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -6682,14 +6682,14 @@ window.JEJU_BRIEFING_DATA = {
       {
         "agency": "제주도청",
         "tag": "재개발·재건축·정비",
-        "noticeNo": "2026-275 (고시)",
-        "title": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면(변경없음) 고시",
-        "dept": "도시건설국 주택토지과",
+        "noticeNo": "제2026-275호",
+        "title": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면 고시",
+        "dept": "제주특별자치도보",
         "date": "2026. 11. 18.",
         "isoDate": "2026-11-18",
-        "summary": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면(변경없음) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68396",
-        "source": "고시·도보",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027",
+        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027"
       },
       {
