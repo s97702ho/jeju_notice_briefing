@@ -6295,7 +6295,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-11": {
     "label": "2026. 12. 11. (최근 7일: 12. 04. ~ 12. 11.)",
-    "updatedAt": "2026. 12. 11. 10:55",
+    "updatedAt": "2026. 12. 11. 11:44",
     "notices": [
       {
         "agency": "제주도청",
@@ -6451,7 +6451,7 @@ window.JEJU_BRIEFING_DATA = {
         "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698",
         "source": "도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
       },
       {
         "agency": "제주시",
