@@ -7225,7 +7225,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-14": {
     "label": "2026. 12. 14. (최근 7일: 12. 07. ~ 12. 14.)",
-    "updatedAt": "2026. 12. 14. 10:55",
+    "updatedAt": "2026. 12. 14. 12:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -7416,7 +7416,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립변경인가를 위한 주민공람 ・ 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110262&currentPageNo=20",
         "source": "고시·공고"
       },
       {
