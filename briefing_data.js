@@ -7225,7 +7225,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-14": {
     "label": "2026. 12. 14. (최근 7일: 12. 07. ~ 12. 14.)",
-    "updatedAt": "2026. 12. 14. 08:55",
+    "updatedAt": "2026. 12. 14. 09:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -7337,7 +7337,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=12",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
