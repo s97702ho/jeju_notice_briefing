@@ -7627,7 +7627,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-15": {
     "label": "2026. 12. 15. (최근 7일: 12. 08. ~ 12. 15.)",
-    "updatedAt": "2026. 12. 15. 12:55",
+    "updatedAt": "2026. 12. 15. 15:49",
     "notices": [
       {
         "agency": "제주시",
@@ -7737,7 +7737,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=9",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=10",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
@@ -7763,24 +7763,12 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=15",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=16",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
     ],
     "archiveNotices": [
-      {
-        "agency": "제주시",
-        "tag": "지형도면·토지규제",
-        "noticeNo": "제주시 고시 제2026-484호",
-        "title": "초지 지형도면 등 해제고시",
-        "dept": "청정축산과",
-        "date": "2026. 12. 03.",
-        "isoDate": "2026-12-03",
-        "summary": "초지 지형도면 등 해제고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110298&currentPageNo=20",
-        "source": "고시·공고"
-      },
       {
         "agency": "제주도청",
         "tag": "개발사업",
