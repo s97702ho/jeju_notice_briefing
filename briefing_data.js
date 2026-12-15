@@ -7627,7 +7627,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-15": {
     "label": "2026. 12. 15. (최근 7일: 12. 08. ~ 12. 15.)",
-    "updatedAt": "2026. 12. 15. 16:55",
+    "updatedAt": "2026. 12. 15. 18:10",
     "notices": [
       {
         "agency": "제주시",
@@ -7638,7 +7638,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=1",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=2",
         "source": "고시·공고"
       },
       {
@@ -7737,7 +7737,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=10",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=12",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
@@ -7763,7 +7763,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=16",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=17",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
@@ -7986,6 +7986,19 @@ window.JEJU_BRIEFING_DATA = {
         "source": "고시·공고"
       },
       {
+        "agency": "제주도청",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-279호",
+        "title": "도시계획시설(공원) 조성사업 실시계획작성(변경) 고시",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 20.",
+        "isoDate": "2026-11-20",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
+      },
+      {
         "agency": "서귀포시",
         "tag": "개발사업",
         "noticeNo": "제2026-297호",
@@ -8000,28 +8013,15 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-279 (고시)",
-        "title": "도시계획시설(공원) 조성사업 실시계획작성(변경) 고시",
-        "dept": "환경산림자원국 산림녹지과",
-        "date": "2026. 11. 18.",
-        "isoDate": "2026-11-18",
-        "summary": "도시계획시설(공원) 조성사업 실시계획작성(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68420",
-        "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042291"
-      },
-      {
-        "agency": "제주도청",
         "tag": "재개발·재건축·정비",
-        "noticeNo": "2026-275 (고시)",
-        "title": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면(변경없음) 고시",
-        "dept": "도시건설국 주택토지과",
+        "noticeNo": "제2026-275호",
+        "title": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면 고시",
+        "dept": "제주특별자치도보",
         "date": "2026. 11. 18.",
         "isoDate": "2026-11-18",
-        "summary": "이도주공1단지아파트 주택재건축정비사업 정비계획 결정(변경) 및 지형도면(변경없음) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68396",
-        "source": "고시·도보",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027",
+        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042027"
       },
       {
