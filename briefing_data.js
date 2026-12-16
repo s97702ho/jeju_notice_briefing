@@ -8041,7 +8041,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-16": {
     "label": "2026. 12. 16. (최근 7일: 12. 09. ~ 12. 16.)",
-    "updatedAt": "2026. 12. 16. 10:55",
+    "updatedAt": "2026. 12. 16. 12:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -8203,7 +8203,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=17",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=18",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
@@ -8411,18 +8411,6 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-20",
         "summary": "도시계획시설(종합의료시설)사업 실시계획(변경) 작성 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68448",
-        "source": "고시·공고"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "기반시설·입지결정",
-        "noticeNo": "2026-281 (고시)",
-        "title": "제주특별자치도 폐기물처리시설 입지 결정(변경) 고시",
-        "dept": "환경산림자원국 자원순환과",
-        "date": "2026. 11. 20.",
-        "isoDate": "2026-11-20",
-        "summary": "제주특별자치도 폐기물처리시설 입지 결정(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68437",
         "source": "고시·공고"
       },
       {
