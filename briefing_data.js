@@ -8041,7 +8041,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-16": {
     "label": "2026. 12. 16. (최근 7일: 12. 09. ~ 12. 16.)",
-    "updatedAt": "2026. 12. 16. 16:55",
+    "updatedAt": "2026. 12. 16. 18:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -8064,7 +8064,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=2",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=3",
         "source": "고시·공고"
       },
       {
@@ -8101,7 +8101,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=5",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=6",
         "source": "고시·공고"
       },
       {
@@ -8189,7 +8189,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=15",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=16",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
@@ -8215,7 +8215,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=20",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
