@@ -8041,7 +8041,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-16": {
     "label": "2026. 12. 16. (최근 7일: 12. 09. ~ 12. 16.)",
-    "updatedAt": "2026. 12. 16. 13:24",
+    "updatedAt": "2026. 12. 16. 16:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -8053,6 +8053,18 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-16",
         "summary": "하원테크노캠퍼스 도시첨단산업단지 조성사업 보상계획 열람 및 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68759",
+        "source": "고시·공고"
+      },
+      {
+        "agency": "제주시",
+        "tag": "지형도면·토지규제",
+        "noticeNo": "제주시 고시 제2026-499호",
+        "title": "초지 지형도면 등 해제 고시",
+        "dept": "청정축산과",
+        "date": "2026. 12. 16.",
+        "isoDate": "2026-12-16",
+        "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=2",
         "source": "고시·공고"
       },
       {
@@ -8089,7 +8101,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=4",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=5",
         "source": "고시·공고"
       },
       {
@@ -8177,7 +8189,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=14",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=15",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
@@ -8203,7 +8215,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 07.",
         "isoDate": "2026-12-07",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=18",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110392&currentPageNo=19",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044531"
       }
@@ -8399,18 +8411,6 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-24",
         "summary": "제주 자원순환재활용산업단지 조성사업 복개형 저류지 공법선정위원회 결과 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68460",
-        "source": "고시·공고"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "2026-287 (고시)",
-        "title": "도시계획시설(종합의료시설)사업 실시계획(변경) 작성 고시",
-        "dept": "안전건강실 보건정책과",
-        "date": "2026. 11. 20.",
-        "isoDate": "2026-11-20",
-        "summary": "도시계획시설(종합의료시설)사업 실시계획(변경) 작성 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68448",
         "source": "고시·공고"
       },
       {
