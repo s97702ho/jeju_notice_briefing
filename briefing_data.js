@@ -8909,7 +8909,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-18": {
     "label": "2026. 12. 18. (최근 7일: 12. 11. ~ 12. 18.)",
-    "updatedAt": "2026. 12. 18. 08:10",
+    "updatedAt": "2026. 12. 18. 08:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -8933,7 +8933,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-18",
         "summary": "제주환경자원순환센터 진입도로 도시계획시설 변경 결정 및 지형도면등 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68807",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2045785"
       },
       {
         "agency": "제주시",
@@ -8945,7 +8946,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-18",
         "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=1",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2045785"
       },
       {
         "agency": "제주시",
