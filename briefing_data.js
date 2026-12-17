@@ -8469,8 +8469,20 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-17": {
     "label": "2026. 12. 17. (최근 7일: 12. 10. ~ 12. 17.)",
-    "updatedAt": "2026. 12. 17. 12:55",
+    "updatedAt": "2026. 12. 17. 16:10",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "2026-3878 (공고)",
+        "title": "『오뚜기 제주N＆Culture』조성사업 환경영향평가 항목 등의 결정내용 공개",
+        "dept": "관광교류국 관광산업과",
+        "date": "2026. 12. 17.",
+        "isoDate": "2026-12-17",
+        "summary": "『오뚜기 제주N＆Culture』조성사업 환경영향평가 항목 등의 결정내용 공개 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#A_68809",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "산업·농공단지",
@@ -8492,7 +8504,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=2",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=3",
         "source": "고시·공고"
       },
       {
@@ -8529,7 +8541,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=5",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=7",
         "source": "고시·공고"
       },
       {
