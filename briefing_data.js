@@ -9863,7 +9863,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-21": {
     "label": "2026. 12. 21. (최근 7일: 12. 14. ~ 12. 21.)",
-    "updatedAt": "2026. 12. 21. 16:10",
+    "updatedAt": "2026. 12. 21. 16:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -9912,7 +9912,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 18.",
         "isoDate": "2026-12-18",
         "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110726&currentPageNo=3",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110726&currentPageNo=4",
         "source": "고시·공고"
       },
       {
