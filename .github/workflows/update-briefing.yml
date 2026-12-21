@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-jeju-briefing
+  cancel-in-progress: false
+
 jobs:
   update-and-deploy:
     runs-on: ubuntu-latest
@@ -37,5 +41,6 @@ jobs:
             echo "변경된 내용이 없습니다."
           else
             git commit -m "chore: update jeju notice briefing data"
+            git pull --rebase origin main
             git push
           fi
