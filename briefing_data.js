@@ -9863,7 +9863,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-21": {
     "label": "2026. 12. 21. (최근 7일: 12. 14. ~ 12. 21.)",
-    "updatedAt": "2026. 12. 21. 10:55",
+    "updatedAt": "2026. 12. 21. 11:41",
     "notices": [
       {
         "agency": "제주도청",
@@ -9985,7 +9985,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=9",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=10",
         "source": "고시·공고"
       },
       {
@@ -10075,7 +10075,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 09.",
         "isoDate": "2026-12-09",
         "summary": "귀덕2리 마을단위특화개발사업 기본 계획 수립 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=20",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110499&currentPageNo=19",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
@@ -10155,7 +10155,7 @@ window.JEJU_BRIEFING_DATA = {
         "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698",
         "source": "도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
       {
         "agency": "제주도청",
@@ -10208,6 +10208,19 @@ window.JEJU_BRIEFING_DATA = {
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
       },
       {
+        "agency": "제주시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-3968호",
+        "title": "도시계획시설(종합의료시설) 일부 조성사업 4차 수용재결신청서 열람 공고",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 27.",
+        "isoDate": "2026-11-27",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043133"
+      },
+      {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
         "noticeNo": "2026-284 (고시)",
@@ -10217,7 +10230,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-25",
         "summary": "김녕관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68440",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
       {
         "agency": "제주도청",
@@ -10229,7 +10243,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-25",
         "summary": "협재관광지 조성계획 및 도시계획시설(유원지)사업 실시계획인가 변경 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68439",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
       {
         "agency": "제주도청",
@@ -10241,7 +10256,34 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-11-25",
         "summary": "곽지관광지(유원지) 개발사업시행 승인(변경) 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/news/law/jeju2.htm#N_68438",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
+      },
+      {
+        "agency": "제주시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-3895호",
+        "title": "도시계획시설(제1-62호,제1-64호 어린이공원) 조성사업 공사완료 공고",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 25.",
+        "isoDate": "2026-11-25",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
+      },
+      {
+        "agency": "서귀포시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-3006호",
+        "title": "도시관리계획(도시계획시설: 도로) 결정(변경)안 재열람 공고",
+        "dept": "제주특별자치도보",
+        "date": "2026. 11. 25.",
+        "isoDate": "2026-11-25",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2042826"
       },
       {
         "agency": "제주도청",
