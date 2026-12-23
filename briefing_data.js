@@ -10644,7 +10644,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-23": {
     "label": "2026. 12. 23. (최근 7일: 12. 16. ~ 12. 23.)",
-    "updatedAt": "2026. 12. 23. 10:55",
+    "updatedAt": "2026. 12. 23. 12:10",
     "notices": [
       {
         "agency": "제주시",
@@ -10691,7 +10691,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 18.",
         "isoDate": "2026-12-18",
         "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=6",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=7",
         "source": "고시·공고"
       },
       {
@@ -10751,7 +10751,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=12",
         "source": "고시·공고"
       },
       {
