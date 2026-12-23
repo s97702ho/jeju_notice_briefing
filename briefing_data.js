@@ -10644,7 +10644,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-23": {
     "label": "2026. 12. 23. (최근 7일: 12. 16. ~ 12. 23.)",
-    "updatedAt": "2026. 12. 23. 09:10",
+    "updatedAt": "2026. 12. 23. 09:55",
     "notices": [
       {
         "agency": "제주시",
@@ -10789,7 +10789,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=14",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=15",
         "source": "고시·공고"
       },
       {
