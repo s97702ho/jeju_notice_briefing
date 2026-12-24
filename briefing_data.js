@@ -11023,7 +11023,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-24": {
     "label": "2026. 12. 24. (최근 7일: 12. 17. ~ 12. 24.)",
-    "updatedAt": "2026. 12. 24. 16:55",
+    "updatedAt": "2026. 12. 24. 18:10",
     "notices": [
       {
         "agency": "제주시",
@@ -11046,7 +11046,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 23.",
         "isoDate": "2026-12-23",
         "summary": "도시관리계획(도시계획시설:문화시설) 결정(폐지) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=4",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=5",
         "source": "고시·공고"
       },
       {
@@ -11058,7 +11058,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 22.",
         "isoDate": "2026-12-22",
         "summary": "월정리 마을단위특화개발사업 시행계획(2차) 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=8",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=9",
         "source": "고시·공고"
       },
       {
@@ -11144,7 +11144,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=15",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=16",
         "source": "고시·공고"
       },
       {
@@ -11168,7 +11168,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 15.",
         "isoDate": "2026-12-15",
         "summary": "도시계획도로 개설사업 분묘 개장 공고[중앙중~오남로간(중로1-1-31) 도시계획도로 개설사업 외 1개 사업] 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110544&currentPageNo=20",
         "source": "고시·공고"
       },
       {
