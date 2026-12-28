@@ -12061,7 +12061,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-28": {
     "label": "2026. 12. 28. (최근 7일: 12. 21. ~ 12. 28.)",
-    "updatedAt": "2026. 12. 28. 09:15",
+    "updatedAt": "2026. 12. 28. 09:55",
     "notices": [
       {
         "agency": "제주도청",
@@ -12073,7 +12073,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "관광개발사업장 점검결과 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#A_68844",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주도청",
@@ -12085,7 +12086,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "성산포(섭지지구) 해양관광단지 개발사업시행 변경승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68925",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주도청",
@@ -12097,7 +12099,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "「서귀포팬텀골프앤리조트 조성사업」개발사업시행 변경승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68916",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주도청",
@@ -12109,7 +12112,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "｢중문관광단지(유원지)｣ 조성사업 개발사업시행 변경승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68891",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주도청",
@@ -12121,7 +12125,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "제주폴로승마리조트 조성사업 개발사업시행 변경 승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68882",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주시",
@@ -12133,7 +12138,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-24",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립(변경)인가 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=3",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
       {
         "agency": "제주도청",
