@@ -12061,7 +12061,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-28": {
     "label": "2026. 12. 28. (최근 7일: 12. 21. ~ 12. 28.)",
-    "updatedAt": "2026. 12. 28. 09:55",
+    "updatedAt": "2026. 12. 28. 10:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -12176,7 +12176,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 23.",
         "isoDate": "2026-12-23",
         "summary": "도시관리계획(도시계획시설:문화시설) 결정(폐지) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=6",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=5",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
@@ -12304,7 +12304,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=16",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=17",
         "source": "고시·공고"
       },
       {
