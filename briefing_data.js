@@ -12061,7 +12061,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-28": {
     "label": "2026. 12. 28. (최근 7일: 12. 21. ~ 12. 28.)",
-    "updatedAt": "2026. 12. 28. 12:55",
+    "updatedAt": "2026. 12. 28. 16:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -12137,7 +12137,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 24.",
         "isoDate": "2026-12-24",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립(변경)인가 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=3",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=6",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
@@ -12176,7 +12176,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 23.",
         "isoDate": "2026-12-23",
         "summary": "도시관리계획(도시계획시설:문화시설) 결정(폐지) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=5",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=7",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
@@ -12189,7 +12189,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 22.",
         "isoDate": "2026-12-22",
         "summary": "월정리 마을단위특화개발사업 시행계획(2차) 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=9",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=10",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
@@ -12242,7 +12242,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 18.",
         "isoDate": "2026-12-18",
         "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=14",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=15",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2045785"
       },
@@ -12255,7 +12255,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 18.",
         "isoDate": "2026-12-18",
         "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110726&currentPageNo=14",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110726&currentPageNo=16",
         "source": "고시·공고"
       },
       {
@@ -12304,7 +12304,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=17",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=18",
         "source": "고시·공고"
       },
       {
