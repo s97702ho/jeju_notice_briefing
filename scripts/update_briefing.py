@@ -248,6 +248,9 @@ def main():
         for m in re.finditer(r'<a[^>]+href="([^"]*seq=(\d+)[^"]*)"[^>]*>(.*?)</a>', dobo_html, re.DOTALL):
             href = html.unescape(m.group(1))
             seq = m.group(2)
+            link_text = clean_text(m.group(3))
+            if "iopenboard" in href or ("2014.htm" not in href and "도보" not in link_text and "호" not in link_text):
+                continue
             if seq in checked_seqs:
                 continue
             checked_seqs.add(seq)
@@ -260,7 +263,7 @@ def main():
                 continue
 
             time.sleep(0.25)
-            detail_url = href if href.startswith("http") else f"https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq={seq}"
+            detail_url = f"https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq={seq}"
             detail_html = fetch_url(f"https://jejunoticebriefing.vercel.app/api/jejudo?type=dobo&seq={seq}")
             if not post_dt:
                 d2 = re.search(r"(\d{4}[-.]\d{1,2}[-.]\d{1,2})", detail_html)
@@ -271,6 +274,8 @@ def main():
 
             for line in clean_html_lines(detail_html):
                 if len(line) < 10 or len(line) > 220:
+                    continue
+                if not re.search(r"고시|공고|제\s*20\d{2}", line):
                     continue
                 if is_target_notice(line):
                     dobo_agency = detect_dobo_agency(line)
