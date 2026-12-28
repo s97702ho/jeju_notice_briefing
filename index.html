@@ -383,7 +383,7 @@
         <select id="dateSelect" class="date-select" aria-label="브리핑 날짜 선택"></select>
         <button type="button" id="forceRefreshBtn" class="btn btn-ghost" title="캐시를 무시하고 최신 데이터를 다시 불러옵니다">새로고침 ↻</button>
         <a class="btn btn-amber" href="https://www.jeju.go.kr/news/online/list/2014.htm" target="_blank" rel="noopener">제주특별자치도보(도보)</a>
-        <a class="btn btn-ghost" href="https://www.jeju.go.kr/news/news/law/jeju2.htm" target="_blank" rel="noopener">도청 고시·공고</a>
+        <a class="btn btn-ghost" href="https://www.jeju.go.kr/news/gosi/law.htm" target="_blank" rel="noopener">도청 고시·공고</a>
       </div>
     </header>
 
@@ -551,6 +551,7 @@
     function safeUrl(url) {
       if (!url) return "#";
       return url
+        .replace(/\/news\/news\/law\/jeju2\.htm/g, "/news/gosi/law.htm")
         .replace(/¤/g, "&curren")
         .replace(/%C2%A4/gi, "&curren")
         .replace(/&amp;/g, "&")

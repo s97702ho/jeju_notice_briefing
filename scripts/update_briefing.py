@@ -205,10 +205,10 @@ def main():
                 if dobo_url:
                     existing_entry["doboUrl"] = dobo_url
 
-    # 1. 제주도청 고시·공고 (최대 20페이지, 1페이지당 10건)
+    # 1. 제주도청 고시·공고 (Vercel 서울 리전 중계 경유, 최대 20페이지)
     try:
         for page in range(1, 21):
-            raw = fetch_url(f"https://www.jeju.go.kr/tool/sido/api.jsp?act=index&page={page}")
+            raw = fetch_url(f"https://jejunoticebriefing.vercel.app/api/jejudo?type=gosi&page={page}")
             data = json.loads(raw)
             gosis = data.get("gosis", [])
             if not gosis:
@@ -232,7 +232,7 @@ def main():
                         "date": format_korean_date(dt, today_date),
                         "isoDate": (dt or today_date).strftime("%Y-%m-%d"),
                         "summary": f"{title} 관련 {cat}입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-                        "url": f"https://www.jeju.go.kr/news/news/law/jeju2.htm#{gb}_{g.get('no', '')}",
+                        "url": f"https://www.jeju.go.kr/news/gosi/law.htm#{gb}_{g.get('no', '')}",
                     }, dt, is_dobo=False)
             if not page_has_valid:
                 break
@@ -241,10 +241,10 @@ def main():
         failed_agencies.add("제주도청")
         print(f"[WARN] 제주도청 고시·공고 조회 오류: {e}")
 
-    # 2. 제주특별자치도보 (도보)
+    # 2. 제주특별자치도보 (도보, Vercel 서울 리전 중계 경유)
     try:
         checked_seqs = set()
-        dobo_html = fetch_url("https://www.jeju.go.kr/news/online/list/2014.htm")
+        dobo_html = fetch_url("https://jejunoticebriefing.vercel.app/api/jejudo?type=dobo")
         for m in re.finditer(r'<a[^>]+href="([^"]*seq=(\d+)[^"]*)"[^>]*>(.*?)</a>', dobo_html, re.DOTALL):
             href = html.unescape(m.group(1))
             seq = m.group(2)
@@ -261,7 +261,7 @@ def main():
 
             time.sleep(0.25)
             detail_url = href if href.startswith("http") else f"https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq={seq}"
-            detail_html = fetch_url(detail_url)
+            detail_html = fetch_url(f"https://jejunoticebriefing.vercel.app/api/jejudo?type=dobo&seq={seq}")
             if not post_dt:
                 d2 = re.search(r"(\d{4}[-.]\d{1,2}[-.]\d{1,2})", detail_html)
                 if d2:
