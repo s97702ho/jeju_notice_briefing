@@ -12061,7 +12061,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-28": {
     "label": "2026. 12. 28. (최근 7일: 12. 21. ~ 12. 28.)",
-    "updatedAt": "2026. 12. 28. 09:10",
+    "updatedAt": "2026. 12. 28. 09:15",
     "notices": [
       {
         "agency": "제주도청",
@@ -12122,19 +12122,6 @@ window.JEJU_BRIEFING_DATA = {
         "summary": "제주폴로승마리조트 조성사업 개발사업시행 변경 승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68882",
         "source": "고시·공고"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "도시·개발",
-        "noticeNo": "도보 (seq:1168088)",
-        "title": "도시계획/토지/주거",
-        "dept": "제주특별자치도보",
-        "date": "2026. 12. 24.",
-        "isoDate": "2026-12-24",
-        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=1168088",
-        "source": "도보",
-        "doboUrl": "https://www.jeju.go.kr/open/open/iopenboard.htm?page=9&act=view&seq=1517868"
       },
       {
         "agency": "제주시",
@@ -12350,19 +12337,6 @@ window.JEJU_BRIEFING_DATA = {
         "summary": "항만시설(건축물) 유지보수공사 실시계획 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#A_68723",
         "source": "고시·도보",
-        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
-      },
-      {
-        "agency": "제주도청",
-        "tag": "환경·경관·영향평가",
-        "noticeNo": "도보 (seq:2044808)",
-        "title": "제98호 제주특별자치도 환경영향평가서등에 관한 협의업무 처리지침",
-        "dept": "제주특별자치도보",
-        "date": "2026. 12. 11.",
-        "isoDate": "2026-12-11",
-        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808",
-        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2044808"
       },
       {
