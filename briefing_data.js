@@ -12465,7 +12465,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-29": {
     "label": "2026. 12. 29. (최근 7일: 12. 22. ~ 12. 29.)",
-    "updatedAt": "2026. 12. 29. 17:51",
+    "updatedAt": "2026. 12. 29. 18:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -12815,22 +12815,22 @@ window.JEJU_BRIEFING_DATA = {
       },
       {
         "agency": "제주도청",
-        "tag": "개발사업",
-        "noticeNo": "2026-296 (고시)",
-        "title": "봉개휴양림 관광지 조성사업 개발사업시행 변경 승인 및 고시",
-        "dept": "관광교류국 관광산업과",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-295호",
+        "title": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시",
+        "dept": "제주특별자치도보",
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
-        "summary": "봉개휴양림 관광지 조성사업 개발사업시행 변경 승인 및 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
-        "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68551",
-        "source": "고시·도보",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698",
+        "source": "도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2043698"
       },
       {
         "agency": "제주도청",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "제2026-295호",
-        "title": "화순항 진입도로 도시계획시설 변경 결정 및 지형도면등 고시",
+        "tag": "개발사업",
+        "noticeNo": "제2026-296호",
+        "title": "&ldquo;봉개휴양림관광지&rdquo;조성사업 개발사업시행 변경승인 및 고시",
         "dept": "제주특별자치도보",
         "date": "2026. 12. 02.",
         "isoDate": "2026-12-02",
