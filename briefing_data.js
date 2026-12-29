@@ -12465,8 +12465,20 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-29": {
     "label": "2026. 12. 29. (최근 7일: 12. 22. ~ 12. 29.)",
-    "updatedAt": "2026. 12. 29. 10:55",
+    "updatedAt": "2026. 12. 29. 12:10",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "개발사업",
+        "noticeNo": "2026-3970 (공고)",
+        "title": "한동·평대 해상풍력발전사업 개발사업시행승인 신청에 따른 주민열람 및 의견청취 공고",
+        "dept": "기후에너지국 기후에너지정책과",
+        "date": "2026. 12. 29.",
+        "isoDate": "2026-12-29",
+        "summary": "한동·평대 해상풍력발전사업 개발사업시행승인 신청에 따른 주민열람 및 의견청취 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/gosi/law.htm#A_68932",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "개발사업",
@@ -12541,7 +12553,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 28.",
         "isoDate": "2026-12-28",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시(정정) 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110984&currentPageNo=1",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110984&currentPageNo=4",
         "source": "고시·공고"
       },
       {
@@ -12553,7 +12565,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 24.",
         "isoDate": "2026-12-24",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립(변경)인가 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=7",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=6",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
@@ -12592,7 +12604,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 23.",
         "isoDate": "2026-12-23",
         "summary": "도시관리계획(도시계획시설:문화시설) 결정(폐지) 입안(안) 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=8",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110831&currentPageNo=11",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
@@ -12605,7 +12617,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 22.",
         "isoDate": "2026-12-22",
         "summary": "월정리 마을단위특화개발사업 시행계획(2차) 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=12",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110843&currentPageNo=13",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
@@ -12720,7 +12732,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 16.",
         "isoDate": "2026-12-16",
         "summary": "초지 지형도면 등 해제 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=19",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110696&currentPageNo=20",
         "source": "고시·공고"
       },
       {
