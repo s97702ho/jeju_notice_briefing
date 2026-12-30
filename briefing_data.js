@@ -12869,7 +12869,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-30": {
     "label": "2026. 12. 30. (최근 7일: 12. 23. ~ 12. 30.)",
-    "updatedAt": "2026. 12. 30. 09:55",
+    "updatedAt": "2026. 12. 30. 10:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -12881,7 +12881,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "올드상하이팜 농어촌관광휴양단지 조성사업 개발사업시행(변경) 승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68977",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주도청",
@@ -12893,7 +12894,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "스코리아 필즈 조성사업 개발사업시행 변경 승인 및 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68934",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주도청",
@@ -12905,7 +12907,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "백통신원 제주리조트 개발사업시행 변경 승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68919",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주도청",
@@ -12917,7 +12920,21 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "수망관광단지 개발사업시행 변경 승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68918",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
+      },
+      {
+        "agency": "제주도청",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-342호",
+        "title": "일반수도사업 인가(변경) 및 도시계획시설 실시계획(변경) 고시(정수장 현대화사업 및 고도정수처리시설사업)",
+        "dept": "제주특별자치도보",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주시",
@@ -12929,19 +12946,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "도시계획시설(경관녹지:신산녹지) 사업 실시계획작성(변경) 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110988&currentPageNo=1",
-        "source": "고시·공고"
-      },
-      {
-        "agency": "제주시",
-        "tag": "민간특례",
-        "noticeNo": "제주시 공고 제2026-4408호",
-        "title": "2026년 제주시 도시공원(오등봉) 민간특례사업 지도・점검 결과 공고",
-        "dept": "도시계획과",
-        "date": "2026. 12. 30.",
-        "isoDate": "2026-12-30",
-        "summary": "2026년 제주시 도시공원(오등봉) 민간특례사업 지도・점검 결과 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110962&currentPageNo=1",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주시",
@@ -12953,7 +12959,34 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "도시관리계획 (도시계획시설:항만) 세부시설 조성계획 결정(변경) 및 지형도면 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111029&currentPageNo=1",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
+      },
+      {
+        "agency": "제주시",
+        "tag": "민간특례",
+        "noticeNo": "제주시 공고 제2026-4408호",
+        "title": "2026년 제주시 도시공원(오등봉) 민간특례사업 지도・점검 결과 공고",
+        "dept": "도시계획과",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "2026년 제주시 도시공원(오등봉) 민간특례사업 지도・점검 결과 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110962&currentPageNo=1",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
+      },
+      {
+        "agency": "서귀포시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "제2026-334호",
+        "title": "도시계획시설(체육시설)사업 실시계획(변경) 인가 고시",
+        "dept": "제주특별자치도보",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "제주특별자치도보에 수록된 항목입니다. 세부 내용 및 첨부 PDF는 도보 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114",
+        "source": "도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "서귀포시",
@@ -12965,7 +12998,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-30",
         "summary": "대정 도시계획도로(중로2-2-12호선) 확포장공사 보상계획 열람공고(변경... 관련 고시·공고입니다. (서귀포시청 관리번호: 76911)",
         "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76911",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주도청",
@@ -12977,7 +13011,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-29",
         "summary": "한동·평대 해상풍력발전사업 개발사업시행승인 신청에 따른 주민열람 및 의견청취 공고 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
         "url": "https://www.jeju.go.kr/news/gosi/law.htm#A_68932",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주도청",
@@ -13054,7 +13089,8 @@ window.JEJU_BRIEFING_DATA = {
         "isoDate": "2026-12-28",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시(정정) 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110984&currentPageNo=5",
-        "source": "고시·공고"
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
       {
         "agency": "제주시",
@@ -13122,6 +13158,19 @@ window.JEJU_BRIEFING_DATA = {
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046289"
       },
       {
+        "agency": "서귀포시",
+        "tag": "도시계획시설·실시계획",
+        "noticeNo": "서귀포시 고시 제2026-330호",
+        "title": "서귀포 성산읍 갯벌식생 복원사업 실시계획 변경 고시",
+        "dept": "해양수산과",
+        "date": "2026. 12. 21.",
+        "isoDate": "2026-12-21",
+        "summary": "서귀포 성산읍 갯벌식생 복원사업 실시계획 변경 고시 관련 고시·공고입니다. (서귀포시청 관리번호: 76807)",
+        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76807",
+        "source": "고시·도보",
+        "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
+      },
+      {
         "agency": "제주도청",
         "tag": "개발사업",
         "noticeNo": "2026-314 (고시)",
@@ -13136,18 +13185,6 @@ window.JEJU_BRIEFING_DATA = {
       }
     ],
     "archiveNotices": [
-      {
-        "agency": "서귀포시",
-        "tag": "도시계획시설·실시계획",
-        "noticeNo": "서귀포시 고시 제2026-330호",
-        "title": "서귀포 성산읍 갯벌식생 복원사업 실시계획 변경 고시",
-        "dept": "해양수산과",
-        "date": "2026. 12. 21.",
-        "isoDate": "2026-12-21",
-        "summary": "서귀포 성산읍 갯벌식생 복원사업 실시계획 변경 고시 관련 고시·공고입니다. (서귀포시청 관리번호: 76807)",
-        "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76807",
-        "source": "고시·공고"
-      },
       {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
