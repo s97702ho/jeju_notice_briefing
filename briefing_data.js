@@ -12869,8 +12869,20 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-30": {
     "label": "2026. 12. 30. (최근 7일: 12. 23. ~ 12. 30.)",
-    "updatedAt": "2026. 12. 30. 17:42",
+    "updatedAt": "2026. 12. 30. 18:10",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "재개발·재건축·정비",
+        "noticeNo": "2026-4026 (공고)",
+        "title": "사업수행능력평가 및 기술인평가 세부평가기준(확정) 공고[노후정수장(어승생) 정비사업(설계)]",
+        "dept": "상하수도본부 상수도부",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "사업수행능력평가 및 기술인평가 세부평가기준(확정) 공고[노후정수장(어승생) 정비사업(설계)] 관련 공고입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/gosi/law.htm#A_69009",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "지형도면·토지규제",
@@ -13012,6 +13024,18 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://eminwon.seogwipo.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?jndinm=OfrNotAncmtEJB&context=NTIS&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&homepage_pbs_yn=Y&subCheck=N&not_ancmt_mgt_no=76911",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
+      },
+      {
+        "agency": "제주시",
+        "tag": "환경·경관·영향평가",
+        "noticeNo": "제주시 공고 제2026-4449호",
+        "title": "2027년도 경관보전 직접지불제 마을 경관보전 관리협약 체결 공고",
+        "dept": "감귤유통과",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "2027년도 경관보전 직접지불제 마을 경관보전 관리협약 체결 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111040&currentPageNo=1",
+        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
