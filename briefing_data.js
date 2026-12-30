@@ -12869,8 +12869,20 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-30": {
     "label": "2026. 12. 30. (최근 7일: 12. 23. ~ 12. 30.)",
-    "updatedAt": "2026. 12. 30. 16:10",
+    "updatedAt": "2026. 12. 30. 16:55",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "지형도면·토지규제",
+        "noticeNo": "2026-344 (고시)",
+        "title": "제주 첨단과학기술단지(2단지) 진입도로 개설공사 도로구역 결정 및 지형도면 고시",
+        "dept": "도시건설국 건설과",
+        "date": "2026. 12. 30.",
+        "isoDate": "2026-12-30",
+        "summary": "제주 첨단과학기술단지(2단지) 진입도로 개설공사 도로구역 결정 및 지형도면 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_68999",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "개발사업",
@@ -13210,18 +13222,6 @@ window.JEJU_BRIEFING_DATA = {
         "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110760&currentPageNo=19",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2045785"
-      },
-      {
-        "agency": "제주시",
-        "tag": "민간특례",
-        "noticeNo": "제주시 고시 제2026-501호",
-        "title": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고",
-        "dept": "도시계획과",
-        "date": "2026. 12. 18.",
-        "isoDate": "2026-12-18",
-        "summary": "도시계획시설[제주시 도시공원(중부)민간특례사업]사업 실시계획인가(변경) 서류의 열람공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110726&currentPageNo=20",
-        "source": "고시·공고"
       },
       {
         "agency": "제주도청",
