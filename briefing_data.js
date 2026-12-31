@@ -13430,7 +13430,7 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-31": {
     "label": "2026. 12. 31. (최근 7일: 12. 24. ~ 12. 31.)",
-    "updatedAt": "2026. 12. 31. 17:38",
+    "updatedAt": "2026. 12. 31. 18:10",
     "notices": [
       {
         "agency": "제주도청",
@@ -13555,7 +13555,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 30.",
         "isoDate": "2026-12-30",
         "summary": "도시관리계획 (도시계획시설:항만) 세부시설 조성계획 결정(변경) 및 지형도면 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111029&currentPageNo=3",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111029&currentPageNo=4",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
@@ -13607,7 +13607,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 30.",
         "isoDate": "2026-12-30",
         "summary": "2027년도 경관보전 직접지불제 마을 경관보전 관리협약 체결 공고 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111040&currentPageNo=4",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=111040&currentPageNo=5",
         "source": "고시·공고"
       },
       {
@@ -13697,7 +13697,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 28.",
         "isoDate": "2026-12-28",
         "summary": "한림2리 마을단위특화개발사업 시행계획(변경) 승인 고시(정정) 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110984&currentPageNo=11",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110984&currentPageNo=12",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
@@ -13710,7 +13710,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 24.",
         "isoDate": "2026-12-24",
         "summary": "세방・한양아파트・노형맨션・아정주택 소규모재건축정비사업 조합설립(변경)인가 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=12",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110905&currentPageNo=13",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2046705"
       },
