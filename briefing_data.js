@@ -13430,8 +13430,20 @@ window.JEJU_BRIEFING_DATA = {
   },
   "2026-12-31": {
     "label": "2026. 12. 31. (최근 7일: 12. 24. ~ 12. 31.)",
-    "updatedAt": "2026. 12. 31. 09:10",
+    "updatedAt": "2026. 12. 31. 09:55",
     "notices": [
+      {
+        "agency": "제주도청",
+        "tag": "개발사업",
+        "noticeNo": "2026-348 (고시)",
+        "title": "표선민속유원지(관광지) 조성사업 개발사업시행 변경승인 고시",
+        "dept": "관광교류국 관광산업과",
+        "date": "2026. 12. 31.",
+        "isoDate": "2026-12-31",
+        "summary": "표선민속유원지(관광지) 조성사업 개발사업시행 변경승인 고시 관련 고시입니다. 세부 필지, 면적, 도면 등은 원문에서 확인하십시오.",
+        "url": "https://www.jeju.go.kr/news/gosi/law.htm#N_69018",
+        "source": "고시·공고"
+      },
       {
         "agency": "제주도청",
         "tag": "도시계획시설·실시계획",
@@ -13530,7 +13542,7 @@ window.JEJU_BRIEFING_DATA = {
         "date": "2026. 12. 30.",
         "isoDate": "2026-12-30",
         "summary": "도시계획시설(경관녹지:신산녹지) 사업 실시계획작성(변경) 고시 관련 고시·공고입니다. 세부 내용은 원문에서 확인하십시오.",
-        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110988&currentPageNo=4",
+        "url": "https://www.jejusi.go.kr/information/intro/notice.do?mode=detail&ancmnt_pbanc_mng_no=110988&currentPageNo=3",
         "source": "고시·도보",
         "doboUrl": "https://www.jeju.go.kr/news/online/list/2014.htm?act=view&seq=2047114"
       },
